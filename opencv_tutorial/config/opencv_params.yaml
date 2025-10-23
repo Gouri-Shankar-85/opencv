@@ -1,0 +1,47 @@
+image_publisher:
+  ros__parameters:
+    image_path: "/home/devan/ROS/opencv_ws/src/opencv_tutorial/images/color-shapes.jpg"
+
+image_threshold:
+  ros__parameters:
+    image_path: "/home/devan/ROS/opencv_ws/src/opencv_tutorial/images/color-shapes.jpg"
+    threshold_value: 240
+
+red_color_detection:
+  ros__parameters:
+    image_path: "/home/devan/ROS/opencv_ws/src/opencv_tutorial/images/color-shapes.jpg"
+    hue_lower: 0
+    hue_upper: 10
+    sat_lower: 120
+    sat_upper: 255
+    val_lower: 120
+    val_upper: 255
+
+image_sharpen:
+  ros__parameters:
+    image_path: "/home/devan/ROS/opencv_ws/src/opencv_tutorial/images/blur_red_apple.jpg"
+    sharpen_strength: 5.0 
+
+edge_detection:
+  ros__parameters:
+    image_path: "/home/devan/ROS/opencv_ws/src/opencv_tutorial/images/color-shapes.jpg"
+    hue_lower: 35
+    hue_upper: 85
+    sat_lower: 50
+    sat_upper: 255
+    val_lower: 50
+    val_upper: 255
+    canny_low_threshold: 50.0
+    canny_high_threshold: 150.0
+
+shape_detection:
+  ros__parameters:
+    image_path: "/home/devan/ROS/opencv_ws/src/opencv_tutorial/images/color-shapes.jpg"
+    hue_lower: 35
+    hue_upper: 85
+    sat_lower: 50
+    sat_upper: 255
+    val_lower: 50
+    val_upper: 255
+    min_area: 200.0
+    
